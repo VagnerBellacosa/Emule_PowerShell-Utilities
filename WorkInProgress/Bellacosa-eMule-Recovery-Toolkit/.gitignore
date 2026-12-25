@@ -1,0 +1,7 @@
+*.csv
+RecoveryReport-*/
+*.part
+*.part.met
+*.part.met.bak
+downloads.txt
+downloads.bak
