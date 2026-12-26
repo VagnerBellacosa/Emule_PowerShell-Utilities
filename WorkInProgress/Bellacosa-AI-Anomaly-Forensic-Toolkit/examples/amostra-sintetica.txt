@@ -1,0 +1,2 @@
+Amostra sintetica, nao evidencia real.
+bind:12345:0:0:0:0:0:0:0:0:0:0:0:0
