@@ -1,0 +1,10 @@
+*.log
+*.csv
+*.json
+*.png
+*.webp
+*.jpg
+*.jpeg
+*.txt
+.env
+local/
