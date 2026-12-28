@@ -1,0 +1,11 @@
+# Nunca publique dados reais de downloads, configuracoes ou logs pessoais.
+*.part
+*.met
+*.met.bak
+downloads.txt
+downloads.bak
+*.emulecollection
+*.log
+*.csv
+links-*.txt
+eMule-Recovery-*/
